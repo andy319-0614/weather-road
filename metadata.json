@@ -1,0 +1,6 @@
+{
+  "name": "날씨로드 (Weather Road)",
+  "description": "한국관광공사 TourAPI 4.0, 카카오 로컬, 문화데이터광장(문체부), 산림청/국립공원(KNPS), 기상청 실시간 API 하이브리드 연동 상황 반응형 관광 큐레이션 및 관광정보 축적 보관함 서비스",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
